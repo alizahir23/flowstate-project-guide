@@ -1,0 +1,16 @@
+{
+  "site": {
+    "title": "Flowstate",
+    "subtitle": "Productivity Suite interview guide",
+    "tagline": "System design, backend, API, PostgreSQL, auth, AWS, Celery/SQS — interview-ready."
+  },
+  "siteIntro": "Your personal project prep site. Walk through architecture, runtime model, every data model, REST endpoints, JWT access/refresh tokens, where PostgreSQL lives on AWS, and what Celery + SQS do. Built vs planned is labeled honestly.",
+  "learningPath": [
+    { "phase": "Pitch", "chapters": ["project-overview-60-second-pitch"] },
+    { "phase": "Architecture", "chapters": ["system-architecture", "runtime-control-model-timer-session-media"] },
+    { "phase": "Data", "chapters": ["postgresql-database-overview", "complete-data-models-er-diagram"] },
+    { "phase": "API & Auth", "chapters": ["rest-api-design", "authentication-access-refresh-tokens"] },
+    { "phase": "Backend & Cloud", "chapters": ["django-drf-backend-structure", "aws-infrastructure-ecs-s3-cloudfront-rds", "celery-sqs-async-job-processing"] },
+    { "phase": "Interview", "chapters": ["key-user-flows", "deployment-docker-ecs", "interview-qa-cheat-sheet"] }
+  ]
+}
